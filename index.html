@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edge-First Manifesto</title>
+</head>
+<body>
+
+<h1>Edge-First: Relationship is the Architecture</h1>
+<p>The foundation is geometric precision. An edge is the relationship between two vertices — not a device, not a location, not a network endpoint. This single reframe is the load-bearing insight everything else rests on. Most of what the industry calls "edge computing" is still node-first thinking; it just moves the node closer to the user. Edge-first means something categorically different: the relationship is primary, and nodes exist to define the edges, not the other way around.</p>
+
+<h2>Data</h2>
+<p>Data in this model is defined by its motion across edges, not its resting location. It originates at a source vertex — the touch point where an externality (physical reality, a human, a legacy system) intersects with the graph — and is given meaning by the edges that carry it outward from there. Asking "where does data live" is the wrong question. The right question is: which edges give this data its purpose and meaning?</p>
+
+<h2>Selection Projection</h2>
+<p>Selective projection is the mechanism by which data sovereignty is achieved. An edge is not an open pipe — it is an intentional filter. What an edge refuses is just as important as what it accepts. This filtering is defined by access control that each terminal brings to the relationship. The edge's behavior emerges from the intersection of both terminals' access controls — neither side alone controls it, and no central authority decides. This is a design requirement, not an emergent property. An undeclared, fully open edge is just a wire. Edge-first rewards deliberate relationship definition and resists laziness. If you don't design your edges explicitly, you haven't built for the edge.</p>
+
+<h2>Ephemerality</h2>
+<p>Ephemerality is a first-class principle, not a degraded state. An edge doesn't need to persist to be real. A transaction between two vertices can be complete, valid, cryptographically provable, and then dissolved — and the graph is no worse for it. Humans, devices, and even atoms enter the graph, define edges, transact, and depart. The graph doesn't break when they leave because no edge was a chokepoint.</p>
+
+<p>In an ephemeral network, one or both vertices (nodes wanting to communicate) may never be present simultaneously; effectively, the connection between them is merely a virtual edge. To support such asynchronous communication, an edge-first network must be designed to relay, holding state elsewhere temporarily until the recipient connects. This means intentional design work, not an automatic property of the topology.</p>
+
+<h2>Verifiable Trust</h2>
+<p>Verifiable trust is a precondition for an edge existing in any meaningful sense, not a feature layered on top. Node A must be able to cryptographically verify that what arrives across an edge actually originated from node B, and that it hasn't been tampered with in transit. Without that, you don't have an edge — you have a wire anyone can tap. Authentication may require server-like bootstrap infrastructure at the margins. Authorization, however, is edge-native and self-executing — encoded in the ACP relationship itself, requiring no central authority to grant or revoke.</p>
+
+<h2>Identity</h2>
+<p>Identity follows the same logic. It is sovereign, self-carried, and ephemeral. A human entering the graph becomes a vertex, temporarily defining edges with peers it connects to. Their identity — the ability to uniquely represent themselves and transact with their own data — travels with them across edges rather than being granted by a central authority each time they knock on a door. Identity is how the human world intersects with the graph — the same pattern as the rainfall sensor intersecting the physical world, or the DNS server intersecting legacy internet infrastructure.</p>
+
+<p>For example, if you want to purchase some shoes at a store, you don’t have to hand over all your private information to do so, but only the minimal necessary to ensure a valid transaction. Edge-first architecture favors your personal information staying with you, and you deciding where, how much, and for how long your data is shared with others.</p>
+
+<h2>Servers / Server-like Nodes</h2>
+<p>Server-like vertices are those whose removal would partition the graph — creating disconnected sub-graphs. That is the precise architectural definition of a chokepoint, and that is what edge-first structurally resists. Not differentiation, not asymmetry — those are fine and often necessary — but mandatory centralization of privilege that makes other vertices dependent. Some server-like vertices are unavoidable: sensors bridging physical reality, identity bootstrap infrastructure, legacy internet externalities like DNS and payment gateways. These are acknowledged and accommodated. But edge-first makes chokepoints architecturally difficult to sustain. You have to fight the design to build one. If your architecture enables data aggregation as a primary goal, you're not building edge-first.</p>
+
+<h2>AI</h2>
+<p>AI in this model is not a node you route through. It is a transformation function that lives in the edge itself — intelligence embedded in the relationship, applied to data as it traverses from one vertex to another. An AI that sits at a server and brokers conversations between peers is just another chokepoint. An AI that lives in the edge is the relationship becoming intelligent. This is the most significant reframe of the principles inherited from prior edge-first thinking.
+If we think of AI as a function of a node, then the data that feeds the inferencing/analysis it can do generally must be "owned" (resident on) that node. This creates a forcing-pressure for nodes to accrete more data as we ask them to do more useful/insightful AI tasks. However, that pressure over time runs into physical and logical limits of computing (and storage!) resources, which limits the lower-end targetability of edge AI on lower powered devices (IoT, etc).</p>
+
+<p>If we instead think of AI as a cooperative function across one (or more) edges of a graph, we can more effectively scale across distributed computing/storage capacity.</p>
+
+<p>If node A has some data, and node B has some other data, and we want to run inferencing/analysis across some or all of the combined A+B data set, we do not have to default to synchronizing (in a persistable way) B’s data to A and vice versa. Instead, we can model the data inputs of the AI as both the data owned locally on that node AND any data received ephemerally from the other node(s) for the purposes of that AI task. We can furthermore wire the AI processes across nodes to "chat" with each other – coordinate and orchestrate with each other – so that collectively the AI output has taken into account the larger context of data, while better utilizing the composite computing resources of multiple devices.</p>
+
+<p>Chiefly, AI in the edge promotes "data conservatism" (and the follow-on effects of privacy and sovereignty). It keeps data where it originates and belongs rather than unnecessarily propagating it elsewhere. That’s a key distinction and value add of edge AI versus cloud-centric AI.</p>
+
+<h2>Centralization</h2>
+<p>Centralization is what happens when you design around nodes instead of edges. Cloud architecture is the pathological extreme opposite. Edge-first structurally resists business models that require data re-ownership as a prerequisite. It doesn't legislate against them; it simply offers them nothing. More precisely: it intentionally resists the architectural prerequisites of surveillance-as-a-business-model. The moral weight is embedded in the design, not declared from outside it. Similarly, centralized economic models like subscriptions are resisted in their normative forms — not prohibited, but made architecturally difficult. Edge-native economic primitives, such as time-bound self-executing authorization as a property of the edge itself, are derivable from these same principles, but the manifesto leaves that design space open.</p>
+
+<h2>Universality</h2>
+<p>Every atom in physical reality already exists in relationship with other atoms — they interact, affect each other, exchange energy and information. These interactions are edges, in the most literal sense. The physical universe is already a graph. It has always been a graph. Computing didn't invent the edge — it discovered that some of those physical edges are worth mirroring in a programmable domain.</p>
+
+<p>When a sensor bridges a physical interaction into the graph, it isn't creating data that didn't exist — it's making a pre-existing edge legible and actionable to computing. The rainfall sensor doesn't invent the relationship between atmosphere and soil; it extends the programmable graph to include it. The human entering the graph doesn't create an identity from nothing; they bring an already-existing self into a domain where that self can transact digitally.</p>
+
+<p>Edge-first, then, is the architecture that takes this seriously. It doesn't pretend computing is a separate world that models reality from a distance. It recognizes that the programmable graph is a selective, sparse participation in a graph that already exists — and designs accordingly. The goal isn't to connect everything; it's to ensure that anything worth connecting can be connected, by the same protocol, without permanent borders or mandatory chokepoints standing in the way.</p>
+
+<p><strong>The nodes exist to define the edges. The edges are the architecture.</strong></p>
+
+</body>
+</html>
